@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyeux Noël, Elina 🎄</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(145deg, #071d17, #173e30, #081b16);
+    color: #fff7e5;
+    overflow-x: hidden;
+}
+
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.snow span {
+    position: absolute;
+    top: -20px;
+    color: white;
+    animation: fall linear infinite;
+    opacity: .7;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.container {
+    width: min(850px, 90%);
+    margin: auto;
+    text-align: center;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+.top {
+    color: #e8c779;
+    font: 12px Arial, sans-serif;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.tree {
+    font-size: 65px;
+    margin: 35px 0 20px;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    to { filter: drop-shadow(0 0 20px #e8c779); }
+}
+
+h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    font-weight: normal;
+    line-height: 1.15;
+}
+
+h1 span {
+    display: block;
+    color: #e8c779;
+    font-style: italic;
+}
+
+.subtitle {
+    max-width: 520px;
+    margin: 25px auto;
+    font: 16px/1.9 Arial, sans-serif;
+    color: #d9e4dc;
+}
+
+.line {
+    width: 90px;
+    height: 1px;
+    background: #e8c779;
+    margin: 30px auto;
+}
+
+.scroll {
+    margin-top: 45px;
+    color: #e8c779;
+    letter-spacing: 3px;
+    font: 11px Arial, sans-serif;
+}
+
+.card {
+    background: #fff8e9;
+    color: #244036;
+    padding: 55px 35px;
+    margin: 0 auto 80px;
+    max-width: 700px;
+    border: 2px solid #d9b76a;
+    box-shadow: 0 20px 60px #0005;
+    position: relative;
+}
+
+.card::before,
+.card::after {
+    content: "✦";
+    color: #bd9850;
+    position: absolute;
+    font-size: 25px;
+}
+
+.card::before {
+    top: 15px;
+    left: 20px;
+}
+
+.card::after {
+    bottom: 15px;
+    right: 20px;
+}
+
+.eyebrow {
+    color: #a17d42;
+    font: 11px Arial, sans-serif;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: normal;
+    margin: 25px 0;
+}
+
+.message {
+    font: 17px/2 Arial, sans-serif;
+    color: #40564a;
+}
+
+.signature {
+    margin-top: 35px;
+    color: #a17d42;
+    font-size: 21px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.gift {
+    padding: 20px 10px 70px;
+    font: 15px/1.9 Arial, sans-serif;
+    color: #e0e9df;
+}
+
+footer {
+    border-top: 1px solid #ffffff25;
+    padding: 30px 10px;
+    font: 13px/2 Arial, sans-serif;
+    color: #d4ded5;
+}
+
+footer strong {
+    color: #e8c779;
+    font-weight: normal;
+}
+
+@media(max-width: 500px) {
+    .card { padding: 45px 23px; }
+    .message { font-size: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="snow" id="snow"></div>
+
+<div class="container">
+
+    <section class="hero">
+
+        <div class="top">Une petite surprise de Noël</div>
+
+        <div class="tree">🎄</div>
+
+        <h1>
+            Joyeux Noël,
+            <span>Elina</span>
+        </h1>
+
+        <p class="subtitle">
+            Que cette période de fêtes t'apporte beaucoup
+            de bonheur, de douceur et de merveilleux souvenirs.
+        </p>
+
+        <div class="line"></div>
+
+        <div style="font-size:25px;color:#e8c779">
+            ✧ ❄ ✧
+        </div>
+
+        <div class="scroll">
+            UNE PETITE ATTENTION POUR TOI ↓
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <div class="eyebrow">
+            Avec mes meilleurs vœux
+        </div>
+
+        <h2>
+            Un Noël plein de magie ✨
+        </h2>
+
+        <div class="message">
+
+            Elina,
+
+            <br><br>
+
+            En cette belle période de Noël, je voulais
+            prendre un petit moment pour t'envoyer
+            mes meilleurs vœux.
+
+            <br><br>
+
+            J'espère que cette journée sera remplie
+            de sourires, de rires, de belles surprises
+            et de moments inoubliables avec les personnes
+            qui comptent pour toi.
+
+            <br><br>
+
+            Que la nouvelle année t'apporte plein de
+            belles choses, de nouvelles aventures,
+            de réussite et surtout beaucoup de bonheur.
+
+            <br><br>
+
+            Continue de sourire, de profiter des petits
+            moments de la vie et de rendre chaque journée
+            un peu plus spéciale.
+
+            <br><br>
+
+            Passe un merveilleux Noël et prends bien soin de toi !
+
+        </div>
+
+        <div class="signature">
+            De la part d'Anas,<br>
+            un ami de Léonie ♥
+        </div>
+
+    </section>
+
+    <div class="gift">
+        🎁<br><br>
+        Que la magie de Noël illumine tes journées
+        et que tous tes rêves trouvent leur chemin.
+        <br>
+        Joyeuses fêtes, Elina !
+    </div>
+
+    <footer>
+        Un petit cadeau de Noël de <strong>Anas</strong>
+        <br>
+        Un ami de Léonie ✦
+        <br>
+        Joyeux Noël ! 🎄
+    </footer>
+
+</div>
+
+<script>
+const snow = document.getElementById("snow");
+
+for (let i = 0; i < 45; i++) {
+    const flake = document.createElement("span");
+
+    flake.textContent = "❄";
+    flake.style.left = Math.random() * 100 + "%";
+    flake.style.fontSize = (8 + Math.random() * 15) + "px";
+    flake.style.animationDuration = (7 + Math.random() * 12) + "s";
+    flake.style.animationDelay = (-Math.random() * 15) + "s";
+
+    snow.appendChild(flake);
+}
+</script>
+
+</body>
+</html>
